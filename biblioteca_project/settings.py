@@ -37,12 +37,13 @@ INSTALLED_APPS = [
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
-    'django.contrib.staticfiles',
+    'django.contrib.staticfiles',   
     
     # Third-party apps
     'rest_framework',
     'corsheaders',
     'django_filters',
+    'oauth2_provider',  # ← AGREGAR ESTO para OAuth 2.0
     
     # Tu aplicación
     'libros',

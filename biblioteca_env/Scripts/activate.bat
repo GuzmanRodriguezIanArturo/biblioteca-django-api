@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\Users\julit\biblioteca_unidad4\biblioteca_env
+set VIRTUAL_ENV=C:\Users\david\Downloads\biblioteca_unidad4\biblioteca_unidad4\biblioteca_env
 
 if not defined PROMPT set PROMPT=$P$G
 
